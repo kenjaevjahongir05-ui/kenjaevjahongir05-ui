@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">
+  <rect x=".5" y=".5" width="466" height="194" rx="4.5" fill="#ffffff"/>
+  <line x1="155" y1="40" x2="155" y2="160" stroke="#e4e2e2"/><line x1="312" y1="40" x2="312" y2="160" stroke="#e4e2e2"/>
+  <g transform="translate(78 0)" text-anchor="middle">
+    <text y="92" font-size="28" font-weight="700" fill="#363636">190</text>
+    <text y="125" font-size="14" font-weight="600" fill="#363636">Всего вкладов</text>
+    <text y="148" font-size="12" fill="#7a7a7a">с 21.08.26</text></g>
+  <g transform="translate(233 0)" text-anchor="middle">
+    <circle cy="78" r="38" fill="none" stroke="#ff3860" stroke-width="5"/>
+    <text y="90" font-size="28" font-weight="700" fill="#363636">4</text>
+    <text y="140" font-size="14" font-weight="700" fill="#ff3860">Текущая серия</text>
+    <text y="162" font-size="12" fill="#7a7a7a">14.12.26 — 17.12.26</text>
+    <path transform="translate(-9 22) scale(1.1)" fill="#ff3860" d="M8 0c1 4 5 5 5 10a5 5 0 01-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/>
+  </g>
+  <g transform="translate(390 0)" text-anchor="middle">
+    <text y="92" font-size="28" font-weight="700" fill="#363636">4</text>
+    <text y="125" font-size="14" font-weight="600" fill="#363636">Самая длинная</text>
+    <text y="148" font-size="12" fill="#7a7a7a">26.08.26 — 29.08.26</text></g>
+</svg>

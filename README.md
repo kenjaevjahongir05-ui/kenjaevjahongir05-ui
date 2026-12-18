@@ -32,10 +32,10 @@
 <table>
   <tr>
     <td valign="top" width="50%">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=kenjaevjahongir05-ui&show_icons=true&include_all_commits=true&count_private=true&theme=buefy&hide_border=true&locale=ru" alt="Статистика GitHub" />
+      <img width="100%" src="./assets/stats.svg" alt="Статистика GitHub" />
     </td>
     <td valign="top" width="50%">
-      <img width="100%" src="https://streak-stats.demolab.com?user=kenjaevjahongir05-ui&theme=buefy&hide_border=true&locale=ru" alt="Серия коммитов" />
+      <img width="100%" src="./assets/streak.svg" alt="Серия коммитов" />
     </td>
   </tr>
 </table>
